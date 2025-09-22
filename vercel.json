@@ -1,0 +1,22 @@
+{
+    "version": 2,
+    "functions": {
+        "steps/api/*.ts": {
+            "runtime": "nodejs@18.20.4",
+            "maxDuration": 10
+        },
+        "steps/api/*.py": {
+            "runtime": "python@3.12.7",
+            "maxDuration": 10
+        }
+    },
+    "routes": [
+        {
+            "src": "/(.*)",
+            "dest": "/api/handler"
+        }
+    ],
+    "env": {
+        "MOTIA_ENV": "production"
+    }
+}
